@@ -1,5 +1,8 @@
 # Car Warehouse Management Web Application
 
+<a href="https://github.com/lesliesam96"><img src="https://raw.githubusercontent.com/lesliesam96/lesliesam96/8435982063e13874a747ebf7523bd88e718faa98/assets/samanthapeak-banner.png" width="640" alt="SamanthaPeak — Intelligence. Engineered for Trust."></a>
+
+
 **Software Quality Engineering & Backend Testing Project**
 
 ## Overview
